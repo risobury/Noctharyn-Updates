@@ -1,7 +1,7 @@
 {
-  "version": "54.0.22",
-  "sha256": "677aaabc2761c2df16b93c79152254a45737e477e2b8e906e0ca9d955e2ae900",
-  "size": 102017809,
-  "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/v54.0.22/Noctharyn_v54_0_22.html",
-  "notes": "Tri koruny – nové príbehové etapy, dialógy, postupné odomykanie budov, obmedzenie rýchlosti počas tutoriálu a výber vládkyne."
+  "version": "54.0.23",
+  "sha256": "ee3d632d91673d34c905e6334eee13bccd386aa09cc9ec54cfeff1272d5d8b7f",
+  "size": 102018069,
+  "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/v54.0.23/Noctharyn_v54_0_23.html",
+  "notes": "Ochrana príbehu – divokí ľudia bez nájazdov do dokončenia Prvej krvi, výber vládkyne iba v príbehu a oprava vodoznaku."
 }
