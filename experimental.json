@@ -1,7 +1,7 @@
 {
-  "version": "54.0.28",
-  "sha256": "5878e840dfe518025000d801f37237a28e876591c0875f0e719852e15a157fd5",
-  "size": 102074732,
-  "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/v54.0.28/Noctharyn_v54_0_28.html",
-  "notes": "Živá ekonomika – inventáre úložísk a výrobných budov, fyzická preprava a zásobovanie, strata zásob a spadnutý náklad. Experimentálna verzia."
+  "version": "54.0.29",
+  "sha256": "77b44d2a5298e19cba9075322b6abb3b45fb83289691d82fc5639bf5089dee4c",
+  "size": 102078592,
+  "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/v54.0.29/Noctharyn_v54_0_29.html",
+  "notes": "Logistika a hospodárstvo – oprava daní, trojdňová bilancia zásob, kapacita nosičov 40 a päť logistických výskumov po +5. Experimentálna verzia."
 }
