@@ -508,9 +508,9 @@
     },
     {
       "path": "desktop/main.cjs",
-      "size": 1737,
-      "sha256": "e7efe2d6bbc1cf9547eb13c3c63265ca58f612d70c64f29b9517937b40e5d2b8",
-      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/e7efe2d6bbc1cf9547eb13c3c63265ca58f612d70c64f29b9517937b40e5d2b8.bin"
+      "size": 1959,
+      "sha256": "0250cb46aab29479c1df86d991ac88d71c5b7236d7577f2a3b4bd32cf5989f1b",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/0250cb46aab29479c1df86d991ac88d71c5b7236d7577f2a3b4bd32cf5989f1b.bin"
     },
     {
       "path": "index.html",
@@ -574,9 +574,9 @@
     },
     {
       "path": "src/compat/03-fullscreen.js",
-      "size": 1111,
-      "sha256": "19860a44ca18c236444ebb74d7e2ea8cbd8255c5bca1512ab5f83938479d3b65",
-      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/19860a44ca18c236444ebb74d7e2ea8cbd8255c5bca1512ab5f83938479d3b65.bin"
+      "size": 1232,
+      "sha256": "37ff7c26e3b6f41c8aad6603356b7a2d4abf0467808f1411a9d9cafd9f8a2889",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/37ff7c26e3b6f41c8aad6603356b7a2d4abf0467808f1411a9d9cafd9f8a2889.bin"
     },
     {
       "path": "src/compat/04-music.js",
