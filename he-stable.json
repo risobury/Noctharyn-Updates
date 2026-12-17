@@ -1,0 +1,894 @@
+{
+  "channel": "stable",
+  "version": "0.0.2",
+  "files": [
+    {
+      "path": "assets/audio/061_asset_061.mp3",
+      "size": 453528,
+      "sha256": "edd526cca81b8b883cdf3e61dbf6b379e12da36b059764310839ce9140bf83ff",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/edd526cca81b8b883cdf3e61dbf6b379e12da36b059764310839ce9140bf83ff.bin"
+    },
+    {
+      "path": "assets/audio/062_asset_062.mp3",
+      "size": 369518,
+      "sha256": "b85e3a433cf5522693a6a3c82c10515ac6acc9464b4c62ac69211ea0586ef2a1",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/b85e3a433cf5522693a6a3c82c10515ac6acc9464b4c62ac69211ea0586ef2a1.bin"
+    },
+    {
+      "path": "assets/audio/063_asset_063.mp3",
+      "size": 415076,
+      "sha256": "b46a5b9a54c9177e19f932e039abb211158ebebbeba848233780830c7aee020f",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/b46a5b9a54c9177e19f932e039abb211158ebebbeba848233780830c7aee020f.bin"
+    },
+    {
+      "path": "assets/audio/064_asset_064.mp3",
+      "size": 383311,
+      "sha256": "10fe9e5be0570a9e049a381385bcb902a2c5a9517f24c47645d7850d58cbb242",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/10fe9e5be0570a9e049a381385bcb902a2c5a9517f24c47645d7850d58cbb242.bin"
+    },
+    {
+      "path": "assets/audio/065_asset_065.mp3",
+      "size": 2089630,
+      "sha256": "bea15e9dd2320b7b0ce773950374cb68e7c85542124b5dd4f020162d3a8f488a",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/bea15e9dd2320b7b0ce773950374cb68e7c85542124b5dd4f020162d3a8f488a.bin"
+    },
+    {
+      "path": "assets/audio/066_asset_066.mp3",
+      "size": 1376957,
+      "sha256": "cd7ef541411241f74bc2ec8952b4f700680078a4ca0de53bc7c65c295c5413dd",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/cd7ef541411241f74bc2ec8952b4f700680078a4ca0de53bc7c65c295c5413dd.bin"
+    },
+    {
+      "path": "assets/audio/067_asset_067.mp3",
+      "size": 1386832,
+      "sha256": "49234c083dd4d9df5dc957f3a49f95daad0d14165181444933c6467fa1526ebc",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/49234c083dd4d9df5dc957f3a49f95daad0d14165181444933c6467fa1526ebc.bin"
+    },
+    {
+      "path": "assets/audio/068_asset_068.mp3",
+      "size": 1322832,
+      "sha256": "53ce596e3921862a7eea3a02d4c2ea5b4884f887420d667eb9887f8a2f99b859",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/53ce596e3921862a7eea3a02d4c2ea5b4884f887420d667eb9887f8a2f99b859.bin"
+    },
+    {
+      "path": "assets/audio/069_asset_069.mp3",
+      "size": 1293209,
+      "sha256": "1920a59d4ebf7cbb211c29aa3a7bbb93a703e58eace2051f3a04b493a186e14b",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/1920a59d4ebf7cbb211c29aa3a7bbb93a703e58eace2051f3a04b493a186e14b.bin"
+    },
+    {
+      "path": "assets/audio/071_asset_071.mp3",
+      "size": 865845,
+      "sha256": "07e693816558852ee930e29b19646adaddd90ddbfe540283461952c167a43d23",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/07e693816558852ee930e29b19646adaddd90ddbfe540283461952c167a43d23.bin"
+    },
+    {
+      "path": "assets/audio/072_asset_072.mp3",
+      "size": 865845,
+      "sha256": "56cc66de171f457260e0c4d3960273b4d24289c46118df0beef88806b1d5ec18",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/56cc66de171f457260e0c4d3960273b4d24289c46118df0beef88806b1d5ec18.bin"
+    },
+    {
+      "path": "assets/generated/actors-hd.json",
+      "size": 10695,
+      "sha256": "4a8abb5b30e8f7033dbe754610e4337f950f46c99f347ea496e2141a9d7b49da",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/4a8abb5b30e8f7033dbe754610e4337f950f46c99f347ea496e2141a9d7b49da.bin"
+    },
+    {
+      "path": "assets/generated/actors-hd.png",
+      "size": 49804752,
+      "sha256": "e103235ae74bc1b21fbcfdef736812dc7fd9df66307e77a27d68c22a07c6fcdc",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/e103235ae74bc1b21fbcfdef736812dc7fd9df66307e77a27d68c22a07c6fcdc.bin"
+    },
+    {
+      "path": "assets/generated/actors.json",
+      "size": 4502,
+      "sha256": "a3d473569c488dd2677313386e442596920da9ccf0892f7d616dbdb47d456230",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/a3d473569c488dd2677313386e442596920da9ccf0892f7d616dbdb47d456230.bin"
+    },
+    {
+      "path": "assets/generated/actors.png",
+      "size": 6050980,
+      "sha256": "05ae30ff66f8013cd416fda0879025f0b23549c53e7b9c3beacf93ec6f8fdd05",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/05ae30ff66f8013cd416fda0879025f0b23549c53e7b9c3beacf93ec6f8fdd05.bin"
+    },
+    {
+      "path": "assets/generated/forest.png",
+      "size": 229255,
+      "sha256": "50c3b527b02e04372782b26e7b24b624c69b7c94cbe248de3bead5b14f41fc46",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/50c3b527b02e04372782b26e7b24b624c69b7c94cbe248de3bead5b14f41fc46.bin"
+    },
+    {
+      "path": "assets/generated/ground.png",
+      "size": 738074,
+      "sha256": "02a49c79f98b40cd0899aac2f03ece24f889201babc534d4363ed079d08337c8",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/02a49c79f98b40cd0899aac2f03ece24f889201babc534d4363ed079d08337c8.bin"
+    },
+    {
+      "path": "assets/generated/world-ground.png",
+      "size": 1141876,
+      "sha256": "e043f8a5aaabb68dbc78bcb6be9d9eadde05d813754ec46f660ff43250a5adc9",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/e043f8a5aaabb68dbc78bcb6be9d9eadde05d813754ec46f660ff43250a5adc9.bin"
+    },
+    {
+      "path": "assets/generated/world-hd.json",
+      "size": 2748,
+      "sha256": "10c23f33941a42407bef5ea182d9bfb1279a0f42467b38812d4b3b82db3e41c0",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/10c23f33941a42407bef5ea182d9bfb1279a0f42467b38812d4b3b82db3e41c0.bin"
+    },
+    {
+      "path": "assets/generated/world-hd.png",
+      "size": 16324355,
+      "sha256": "18a09c751220a73bf035698dd89d6b9e60d7a01517baefad43ec4d55a12aef9e",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/18a09c751220a73bf035698dd89d6b9e60d7a01517baefad43ec4d55a12aef9e.bin"
+    },
+    {
+      "path": "assets/generated/world.json",
+      "size": 1022,
+      "sha256": "66fb1dacd05a092059ab4d81df551f9758a313760db123ad42ecb38841c08641",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/66fb1dacd05a092059ab4d81df551f9758a313760db123ad42ecb38841c08641.bin"
+    },
+    {
+      "path": "assets/generated/world.png",
+      "size": 1831451,
+      "sha256": "969053d145a86f067903119df81e8c13678d44eb50dbb166272a0b8921a1d0cc",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/969053d145a86f067903119df81e8c13678d44eb50dbb166272a0b8921a1d0cc.bin"
+    },
+    {
+      "path": "assets/images/001_menu_background.webp",
+      "size": 1977786,
+      "sha256": "14d4c04a91b34631d5d4389b0638344ae3c5c01d95d08ba6b8bb6d1d8d9c152e",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/14d4c04a91b34631d5d4389b0638344ae3c5c01d95d08ba6b8bb6d1d8d9c152e.bin"
+    },
+    {
+      "path": "assets/images/002_portrait.webp",
+      "size": 1995222,
+      "sha256": "fb7f5b92b33b8933fc39477818e90d315c7c103e721ecfd277ca44820431484d",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/fb7f5b92b33b8933fc39477818e90d315c7c103e721ecfd277ca44820431484d.bin"
+    },
+    {
+      "path": "assets/images/003_portrait.png",
+      "size": 2671695,
+      "sha256": "e195dd8991c21524accdab97d15f454f8bae28ec6138180bb77cdfc02a755814",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/e195dd8991c21524accdab97d15f454f8bae28ec6138180bb77cdfc02a755814.bin"
+    },
+    {
+      "path": "assets/images/004_portrait.png",
+      "size": 2965624,
+      "sha256": "f5c530c10ac6526c97b86af43c43a3cff381b996846b3a06daeb656c057e2ecd",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/f5c530c10ac6526c97b86af43c43a3cff381b996846b3a06daeb656c057e2ecd.bin"
+    },
+    {
+      "path": "assets/images/005_watchtowerArt.src.png",
+      "size": 262167,
+      "sha256": "a52bfb89c41021fe103c554537faf02e2ed4a046bb4a6a1bc70a754a806b2020",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/a52bfb89c41021fe103c554537faf02e2ed4a046bb4a6a1bc70a754a806b2020.bin"
+    },
+    {
+      "path": "assets/images/006_MILITARY_ART_DATA.webp",
+      "size": 3016044,
+      "sha256": "f98a72f7f0c3e8bbf6e86fff52576b83eebc9a3ff18469ad71e35cfabf4d731b",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/f98a72f7f0c3e8bbf6e86fff52576b83eebc9a3ff18469ad71e35cfabf4d731b.bin"
+    },
+    {
+      "path": "assets/images/007_ETHE_UNIT_DATA.webp",
+      "size": 1078760,
+      "sha256": "9ba5b61ce71f22462b838008cfeed2b354c08d0c75a151abb2128f37de19e40a",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/9ba5b61ce71f22462b838008cfeed2b354c08d0c75a151abb2128f37de19e40a.bin"
+    },
+    {
+      "path": "assets/images/008_ETHE_SHIP_DATA.webp",
+      "size": 823872,
+      "sha256": "60f3dcb37910ba425cade9340be8887e609d93bbcc5b7f6856673d897d2b9680",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/60f3dcb37910ba425cade9340be8887e609d93bbcc5b7f6856673d897d2b9680.bin"
+    },
+    {
+      "path": "assets/images/009_ETHE_PORTRAIT_DATA.webp",
+      "size": 864418,
+      "sha256": "852c004c4c833a2f53eb2fa0ecfc24499e16c19b58f296f0a8f1046dd45aff6b",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/852c004c4c833a2f53eb2fa0ecfc24499e16c19b58f296f0a8f1046dd45aff6b.bin"
+    },
+    {
+      "path": "assets/images/010_ETHE_PEOPLE_DATA.webp",
+      "size": 508186,
+      "sha256": "329ba073d2b769e33d8edac841c7f20bf9fa20003542bac703e25d16bc0df05c",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/329ba073d2b769e33d8edac841c7f20bf9fa20003542bac703e25d16bc0df05c.bin"
+    },
+    {
+      "path": "assets/images/011_ETHE_PEOPLE_PORTRAIT_DATA.webp",
+      "size": 542298,
+      "sha256": "ac71ae67d24a9a30aca6a6412d0916370f911dbf9c9a7f3aee149fbc60e660c9",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/ac71ae67d24a9a30aca6a6412d0916370f911dbf9c9a7f3aee149fbc60e660c9.bin"
+    },
+    {
+      "path": "assets/images/012_sword.webp",
+      "size": 119062,
+      "sha256": "456f974105f4cefbb4ee47506c0c3805ab1a2aa745451818a78f7d8efcd7d0cf",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/456f974105f4cefbb4ee47506c0c3805ab1a2aa745451818a78f7d8efcd7d0cf.bin"
+    },
+    {
+      "path": "assets/images/013_spear.webp",
+      "size": 107492,
+      "sha256": "f5e1c5760042468bbacba61926a87b769171c9ba90f009c261c67c7b86716fab",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/f5e1c5760042468bbacba61926a87b769171c9ba90f009c261c67c7b86716fab.bin"
+    },
+    {
+      "path": "assets/images/014_bow.webp",
+      "size": 112122,
+      "sha256": "a3e38d72911f56f19fc1e79e966e396dc06282d48d531c418f71ab2c05d1fddb",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/a3e38d72911f56f19fc1e79e966e396dc06282d48d531c418f71ab2c05d1fddb.bin"
+    },
+    {
+      "path": "assets/images/015_crossbow.webp",
+      "size": 109068,
+      "sha256": "7703229500c1dd08aeb7b16e5e057958c1b138e1b14cac04619b2dddf2d7849f",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/7703229500c1dd08aeb7b16e5e057958c1b138e1b14cac04619b2dddf2d7849f.bin"
+    },
+    {
+      "path": "assets/images/016_horse.webp",
+      "size": 105292,
+      "sha256": "826b8e6c8ddcc68c31ae30b4ac57e15ac4825c93083a96f81e1910a4057851f2",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/826b8e6c8ddcc68c31ae30b4ac57e15ac4825c93083a96f81e1910a4057851f2.bin"
+    },
+    {
+      "path": "assets/images/017_dragon.webp",
+      "size": 107880,
+      "sha256": "64f0bce64a333e5d16e0fb372b1b90b020ba2d09e7fb01ca598b8f4f15bbe6bc",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/64f0bce64a333e5d16e0fb372b1b90b020ba2d09e7fb01ca598b8f4f15bbe6bc.bin"
+    },
+    {
+      "path": "assets/images/018_mage.webp",
+      "size": 135926,
+      "sha256": "bd96af21a3194d0965e128a85cfbe4bfb07f19f34b07edb9b143fd82c3d8f917",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/bd96af21a3194d0965e128a85cfbe4bfb07f19f34b07edb9b143fd82c3d8f917.bin"
+    },
+    {
+      "path": "assets/images/019_priestess.webp",
+      "size": 136698,
+      "sha256": "f0f0863f01a241cef402b67cb4370ace1f68f0c46524771b32bba35e29ff0c6c",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/f0f0863f01a241cef402b67cb4370ace1f68f0c46524771b32bba35e29ff0c6c.bin"
+    },
+    {
+      "path": "assets/images/020_ETHELION_ART_DATA.webp",
+      "size": 841362,
+      "sha256": "45a1fdda2fe5f99bb14320990310caa2f4c21d09e76b8b53ddc1443aa82331ec",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/45a1fdda2fe5f99bb14320990310caa2f4c21d09e76b8b53ddc1443aa82331ec.bin"
+    },
+    {
+      "path": "assets/images/021_NAVAL_DATA.png",
+      "size": 2480879,
+      "sha256": "e451bdae3b60b7ddbb6b1dc602f6cfe981486bc0b869405f9492273d9b01f3a6",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/e451bdae3b60b7ddbb6b1dc602f6cfe981486bc0b869405f9492273d9b01f3a6.bin"
+    },
+    {
+      "path": "assets/images/022_ATLAS_DATA.png",
+      "size": 2248813,
+      "sha256": "2c9c0780b1defbd2967d56fd7cdf4e7fc2b8d7d6ded6400737eddd9b8efab7b9",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/2c9c0780b1defbd2967d56fd7cdf4e7fc2b8d7d6ded6400737eddd9b8efab7b9.bin"
+    },
+    {
+      "path": "assets/images/023_TERRAIN_DATA.webp",
+      "size": 2558546,
+      "sha256": "a15617646f417a856bf336a25390d1d97079fe825728f245c3cdd66b48cd6a61",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/a15617646f417a856bf336a25390d1d97079fe825728f245c3cdd66b48cd6a61.bin"
+    },
+    {
+      "path": "assets/images/024_GEOGRAPHY_DATA.webp",
+      "size": 1822078,
+      "sha256": "4f4a9c92c90cc27ef71e6f838042083228f297ee4003730f6d24de4beffc5cae",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/4f4a9c92c90cc27ef71e6f838042083228f297ee4003730f6d24de4beffc5cae.bin"
+    },
+    {
+      "path": "assets/images/025_MOON_COURT_DATA.png",
+      "size": 1752626,
+      "sha256": "b99669ceb12d18bb787f75c6a23cb00fdbde232b95b485d70c1916637d7236d4",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/b99669ceb12d18bb787f75c6a23cb00fdbde232b95b485d70c1916637d7236d4.bin"
+    },
+    {
+      "path": "assets/images/026_SERVICE_DATA.png",
+      "size": 2627512,
+      "sha256": "da7c645da0041f53311edbc152205857a43df3eacad9338812393f1016936967",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/da7c645da0041f53311edbc152205857a43df3eacad9338812393f1016936967.bin"
+    },
+    {
+      "path": "assets/images/027_WATER_HD_DATA.webp",
+      "size": 240516,
+      "sha256": "27f04c6040bb366c917fdf4d53cfea65943f8030c965323c0db31c7a3afba2d3",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/27f04c6040bb366c917fdf4d53cfea65943f8030c965323c0db31c7a3afba2d3.bin"
+    },
+    {
+      "path": "assets/images/028_NATURAL_GROUND_DATA.webp",
+      "size": 763852,
+      "sha256": "8d3384f2244060500e85ef10e2122440581d924b09bdda2189d06e35fd2f40dc",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/8d3384f2244060500e85ef10e2122440581d924b09bdda2189d06e35fd2f40dc.bin"
+    },
+    {
+      "path": "assets/images/029_TERRITORY_GROUND_DATA.webp",
+      "size": 782874,
+      "sha256": "3e4be12754271d605a2df1c24dc72bf346cb0d340571cfbd2e685e18c2fd71fd",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/3e4be12754271d605a2df1c24dc72bf346cb0d340571cfbd2e685e18c2fd71fd.bin"
+    },
+    {
+      "path": "assets/images/030_COMPLEX_DATA.webp",
+      "size": 1838754,
+      "sha256": "b9e278934b8cbb12e1c397eb83a2602ac1553ee45b20dcf18c568121fce3145c",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/b9e278934b8cbb12e1c397eb83a2602ac1553ee45b20dcf18c568121fce3145c.bin"
+    },
+    {
+      "path": "assets/images/031_MANOR_DATA.png",
+      "size": 2242111,
+      "sha256": "5ad28e7693d50b32b8e8aa35cb979e43c688c1c62dfd98ef0de3182d49e26a1e",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/5ad28e7693d50b32b8e8aa35cb979e43c688c1c62dfd98ef0de3182d49e26a1e.bin"
+    },
+    {
+      "path": "assets/images/032_PROC_ART_DATA.png",
+      "size": 2278299,
+      "sha256": "5e61b030762e5d78732a599b8da5507433eea83ca139f7d600c8b526ba2d36e6",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/5e61b030762e5d78732a599b8da5507433eea83ca139f7d600c8b526ba2d36e6.bin"
+    },
+    {
+      "path": "assets/images/033_PROC_VERTICAL_DATA.webp",
+      "size": 1963992,
+      "sha256": "1ef099236b83ff313a674a00dc21f8385cb3ae87447012b1044c252e88a16114",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/1ef099236b83ff313a674a00dc21f8385cb3ae87447012b1044c252e88a16114.bin"
+    },
+    {
+      "path": "assets/images/034_DISTRICT_DATA.png",
+      "size": 1930216,
+      "sha256": "21d6e0bdccf29d242cb3a723790b607f9618686dfb765d9e68d84855b7e5445f",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/21d6e0bdccf29d242cb3a723790b607f9618686dfb765d9e68d84855b7e5445f.bin"
+    },
+    {
+      "path": "assets/images/035_WELL_DISTRICT_DATA.webp",
+      "size": 2042124,
+      "sha256": "7310db337a31ceaf4924377d2566011b094206e7c9677f0042978d1cc98998da",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/7310db337a31ceaf4924377d2566011b094206e7c9677f0042978d1cc98998da.bin"
+    },
+    {
+      "path": "assets/images/036_FARM_DISTRICT_DATA.webp",
+      "size": 2099854,
+      "sha256": "450191f3e2281165bff25c14fd06aaeddd4c898687af06574c57d217ca653bb8",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/450191f3e2281165bff25c14fd06aaeddd4c898687af06574c57d217ca653bb8.bin"
+    },
+    {
+      "path": "assets/images/037_DISTRICT_VARIANT_DATA.webp",
+      "size": 1997302,
+      "sha256": "9ee206113350f1798267c1fa7c3d499e0a1396d08acad11b143fbab17b2c4234",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/9ee206113350f1798267c1fa7c3d499e0a1396d08acad11b143fbab17b2c4234.bin"
+    },
+    {
+      "path": "assets/images/038_CITADEL_DATA.png",
+      "size": 2251408,
+      "sha256": "36ad5de68e88523f5b39e2bde3bdee6313257dd0d6756c8a9dd00e2d1122746b",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/36ad5de68e88523f5b39e2bde3bdee6313257dd0d6756c8a9dd00e2d1122746b.bin"
+    },
+    {
+      "path": "assets/images/039_ABYSS_DATA.png",
+      "size": 2264049,
+      "sha256": "df0ebeef66fca76a943b1069808b3a3c9be7756a8e4562c0c819673fb63bb6be",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/df0ebeef66fca76a943b1069808b3a3c9be7756a8e4562c0c819673fb63bb6be.bin"
+    },
+    {
+      "path": "assets/images/040_SKY_CITADEL_DATA.png",
+      "size": 1890206,
+      "sha256": "2fd1603040a793b1cfc66664d3ac75c1a0953645d5ed01f744b3f92063d8ee7d",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/2fd1603040a793b1cfc66664d3ac75c1a0953645d5ed01f744b3f92063d8ee7d.bin"
+    },
+    {
+      "path": "assets/images/041_FOUNDER_DATA.png",
+      "size": 1480484,
+      "sha256": "f6822c809103deb76bbcb8eb6f7c7012e343046adcc0fe17444cb51fbddaf1ba",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/f6822c809103deb76bbcb8eb6f7c7012e343046adcc0fe17444cb51fbddaf1ba.bin"
+    },
+    {
+      "path": "assets/images/042_CITIZEN_DATA.webp",
+      "size": 740048,
+      "sha256": "04db607addab81e8f94d1d723668ae8c1a48cd757d00b49bb89522ac24ff62bf",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/04db607addab81e8f94d1d723668ae8c1a48cd757d00b49bb89522ac24ff62bf.bin"
+    },
+    {
+      "path": "assets/images/043_TRANSPORT_ROAD_DATA.webp",
+      "size": 728336,
+      "sha256": "d4ce2c4b2ecaff6861977c52f6a1ef33514dc0f8e3d9c23d25253a46547ba428",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/d4ce2c4b2ecaff6861977c52f6a1ef33514dc0f8e3d9c23d25253a46547ba428.bin"
+    },
+    {
+      "path": "assets/images/044_TRANSPORT_BRIDGE_DATA.webp",
+      "size": 1102210,
+      "sha256": "6c0c0783383c00bcd91ba965fceb136919bd2131125128cdcd776646eb873275",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/6c0c0783383c00bcd91ba965fceb136919bd2131125128cdcd776646eb873275.bin"
+    },
+    {
+      "path": "assets/images/045_wild.webp",
+      "size": 101396,
+      "sha256": "c09fffb838f9ebe70e6dc76ad2c7f0872f6779cb3e429e87ab2ed19e7e50323e",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/c09fffb838f9ebe70e6dc76ad2c7f0872f6779cb3e429e87ab2ed19e7e50323e.bin"
+    },
+    {
+      "path": "assets/images/046_north.webp",
+      "size": 98182,
+      "sha256": "0e960bb9ae5e698163f066bdf260e67df9548dc08d6cd9ced610283809577d28",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/0e960bb9ae5e698163f066bdf260e67df9548dc08d6cd9ced610283809577d28.bin"
+    },
+    {
+      "path": "assets/images/047_coast.webp",
+      "size": 99124,
+      "sha256": "b923dfb9b41fc043210430f769a8e0b0683a4ae998792638323ee04cadd1c8dc",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/b923dfb9b41fc043210430f769a8e0b0683a4ae998792638323ee04cadd1c8dc.bin"
+    },
+    {
+      "path": "assets/images/048_iron.webp",
+      "size": 213402,
+      "sha256": "e7858fa12a586dc800c8a48769a288ea1565157b82d9c6506a8e50123ec280d0",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/e7858fa12a586dc800c8a48769a288ea1565157b82d9c6506a8e50123ec280d0.bin"
+    },
+    {
+      "path": "assets/images/049_redbeard.webp",
+      "size": 242626,
+      "sha256": "9bd2298eaede12a851464f6cb2e57679738587442ea67d08ee1757d20f644a44",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/9bd2298eaede12a851464f6cb2e57679738587442ea67d08ee1757d20f644a44.bin"
+    },
+    {
+      "path": "assets/images/050_orcs.webp",
+      "size": 208906,
+      "sha256": "2e50d6e6b78fc06a4a21f749080efca90197885c9df03221ba68cc20540b965c",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/2e50d6e6b78fc06a4a21f749080efca90197885c9df03221ba68cc20540b965c.bin"
+    },
+    {
+      "path": "assets/images/051_asset_051.webp",
+      "size": 50506,
+      "sha256": "d69454ff808437dcfa7a96e73adea685aa1e4f593796e03e641a2707f9f8015c",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/d69454ff808437dcfa7a96e73adea685aa1e4f593796e03e641a2707f9f8015c.bin"
+    },
+    {
+      "path": "assets/images/052_asset_052.webp",
+      "size": 61436,
+      "sha256": "e24ce906190364030f43aaa1b90d130755749f65d8312793e63da926282adcec",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/e24ce906190364030f43aaa1b90d130755749f65d8312793e63da926282adcec.bin"
+    },
+    {
+      "path": "assets/images/053_asset_053.webp",
+      "size": 64746,
+      "sha256": "6a08e2e7ccc3d1553a8af95811854be4a5c70503e6ce5214bb08ff77dcada369",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/6a08e2e7ccc3d1553a8af95811854be4a5c70503e6ce5214bb08ff77dcada369.bin"
+    },
+    {
+      "path": "assets/images/054_asset_054.webp",
+      "size": 56732,
+      "sha256": "0e2ba1dfeba23caa259572d3403ef507ef7e0223d4199ee4cabdcba1f89ec329",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/0e2ba1dfeba23caa259572d3403ef507ef7e0223d4199ee4cabdcba1f89ec329.bin"
+    },
+    {
+      "path": "assets/images/055_asset_055.webp",
+      "size": 54782,
+      "sha256": "9a70dd2040539176a05dff5383ad0b5570006981160d29629a7ccba7ef429c24",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/9a70dd2040539176a05dff5383ad0b5570006981160d29629a7ccba7ef429c24.bin"
+    },
+    {
+      "path": "assets/images/056_asset_056.webp",
+      "size": 55542,
+      "sha256": "1400f56973304885288c912dffac338f1b9b54ae332189ab8d116f8781c5cdb0",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/1400f56973304885288c912dffac338f1b9b54ae332189ab8d116f8781c5cdb0.bin"
+    },
+    {
+      "path": "assets/images/057_STORY_ATLAS_DATA.webp",
+      "size": 895016,
+      "sha256": "ac34ee925b69220fb8d6861e2b267d1aa03c6984e730d3f044917cc2bc61038a",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/ac34ee925b69220fb8d6861e2b267d1aa03c6984e730d3f044917cc2bc61038a.bin"
+    },
+    {
+      "path": "assets/images/058_ERA_ATLAS_DATA.webp",
+      "size": 806210,
+      "sha256": "351debcf0451732302f7f3fd7b84cacfd0504414ca97eb2f53d01159b3a8bf72",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/351debcf0451732302f7f3fd7b84cacfd0504414ca97eb2f53d01159b3a8bf72.bin"
+    },
+    {
+      "path": "assets/images/059_WILD_UNIT_DATA.webp",
+      "size": 479602,
+      "sha256": "62de3abb2b61adc708b803c1cfbe6f1e25ecf4d0d9dc32bd3c84c88561808d35",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/62de3abb2b61adc708b803c1cfbe6f1e25ecf4d0d9dc32bd3c84c88561808d35.bin"
+    },
+    {
+      "path": "assets/images/060_WILD_CAMP_DATA.webp",
+      "size": 351484,
+      "sha256": "add384eec5a635ea88a17c032e03ec8afd3c97ec3a659cd404eee65f98277534",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/add384eec5a635ea88a17c032e03ec8afd3c97ec3a659cd404eee65f98277534.bin"
+    },
+    {
+      "path": "assets/images/070_ALTERNATE_MENU.webp",
+      "size": 611918,
+      "sha256": "72e87bc73f256ad9d27bba56b5a8f7155702c76a38e07afc63a0d84e52394122",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/72e87bc73f256ad9d27bba56b5a8f7155702c76a38e07afc63a0d84e52394122.bin"
+    },
+    {
+      "path": "assets/manifest.json",
+      "size": 22931,
+      "sha256": "0a1e3a9d5ad9799fb7ceebedd97ad7ea486184eadb32b8e729945d876ef097fa",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/0a1e3a9d5ad9799fb7ceebedd97ad7ea486184eadb32b8e729945d876ef097fa.bin"
+    },
+    {
+      "path": "desktop/main.cjs",
+      "size": 1737,
+      "sha256": "e7efe2d6bbc1cf9547eb13c3c63265ca58f612d70c64f29b9517937b40e5d2b8",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/e7efe2d6bbc1cf9547eb13c3c63265ca58f612d70c64f29b9517937b40e5d2b8.bin"
+    },
+    {
+      "path": "index.html",
+      "size": 16276,
+      "sha256": "d51e6d6d7df9a5fd4f7f1e75e91d08b6179f65a45c59688a1dc17dc7e9968f06",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/d51e6d6d7df9a5fd4f7f1e75e91d08b6179f65a45c59688a1dc17dc7e9968f06.bin"
+    },
+    {
+      "path": "package.json",
+      "size": 1313,
+      "sha256": "628911429045dfd537b314a48cc47cd09975952039a9fd3cb96e69dab49515c7",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/628911429045dfd537b314a48cc47cd09975952039a9fd3cb96e69dab49515c7.bin"
+    },
+    {
+      "path": "prototypes/actors.html",
+      "size": 2361,
+      "sha256": "04271a62e56ef0ff7b1bc27bee3f73e4f7469186c579930a2799f776851527b4",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/04271a62e56ef0ff7b1bc27bee3f73e4f7469186c579930a2799f776851527b4.bin"
+    },
+    {
+      "path": "prototypes/engine-menu.html",
+      "size": 1160,
+      "sha256": "18d97d5a87993548f98d59b37e1546c70682e4e554a492e8797beef041fad1e3",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/18d97d5a87993548f98d59b37e1546c70682e4e554a492e8797beef041fad1e3.bin"
+    },
+    {
+      "path": "prototypes/optimized.html",
+      "size": 3691,
+      "sha256": "a6f111954a4dc8b9bf13016cccaaf307edb3518c57a7e6010ccb5549c01e5d70",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/a6f111954a4dc8b9bf13016cccaaf307edb3518c57a7e6010ccb5549c01e5d70.bin"
+    },
+    {
+      "path": "prototypes/terrain.html",
+      "size": 1969,
+      "sha256": "9c4f4f24f00f93177ac53ea09239a0bfc0e88fd974cc7779bfd9292311ad0bcc",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/9c4f4f24f00f93177ac53ea09239a0bfc0e88fd974cc7779bfd9292311ad0bcc.bin"
+    },
+    {
+      "path": "prototypes/webgl.html",
+      "size": 544,
+      "sha256": "a82ced55d0823dc520d729c7d7cb53c74814e8fd87002d2d609e808d6bcf70fe",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/a82ced55d0823dc520d729c7d7cb53c74814e8fd87002d2d609e808d6bcf70fe.bin"
+    },
+    {
+      "path": "prototypes/world.html",
+      "size": 2080,
+      "sha256": "b7d3b1405b6ad33ec3fe9f865ceca7458d8549a69e0d40941f25ac5e67889481",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/b7d3b1405b6ad33ec3fe9f865ceca7458d8549a69e0d40941f25ac5e67889481.bin"
+    },
+    {
+      "path": "src/compat/01-watermark.js",
+      "size": 158,
+      "sha256": "5ac3495f62a7a8c4223f4783d0ed7f79f54d9ec9c53f0065e4c5e8e80daeff22",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/5ac3495f62a7a8c4223f4783d0ed7f79f54d9ec9c53f0065e4c5e8e80daeff22.bin"
+    },
+    {
+      "path": "src/compat/02-game-core.js",
+      "size": 84062093,
+      "sha256": "7462735a90256b4170d7ae104390c54c88f6f9a333da4d626ac17148995f997b",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/7462735a90256b4170d7ae104390c54c88f6f9a333da4d626ac17148995f997b.bin"
+    },
+    {
+      "path": "src/compat/03-fullscreen.js",
+      "size": 1111,
+      "sha256": "19860a44ca18c236444ebb74d7e2ea8cbd8255c5bca1512ab5f83938479d3b65",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/19860a44ca18c236444ebb74d7e2ea8cbd8255c5bca1512ab5f83938479d3b65.bin"
+    },
+    {
+      "path": "src/compat/04-music.js",
+      "size": 12127575,
+      "sha256": "92c54aaefd643bc525d0fd79989b27a539377283a30238073c9cdb0c68d2ad3f",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/92c54aaefd643bc525d0fd79989b27a539377283a30238073c9cdb0c68d2ad3f.bin"
+    },
+    {
+      "path": "src/compat/05-easter-egg.js",
+      "size": 818196,
+      "sha256": "ae9ff9f70fdad9b57ab368966192cae3bce8289d4cc05b647c2a9e3353d5d1fd",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/ae9ff9f70fdad9b57ab368966192cae3bce8289d4cc05b647c2a9e3353d5d1fd.bin"
+    },
+    {
+      "path": "src/compat/06-quit.js",
+      "size": 195,
+      "sha256": "580dacf8d68c4e8540fff6b8bf87836f268bbf71fb283121fdb74be16c71afea",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/580dacf8d68c4e8540fff6b8bf87836f268bbf71fb283121fdb74be16c71afea.bin"
+    },
+    {
+      "path": "src/compat/07-localization.js",
+      "size": 37390,
+      "sha256": "f4937c67b9b7a1461c78cec74e9b3e577c498defe8e7177e074b4829f931875d",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/f4937c67b9b7a1461c78cec74e9b3e577c498defe8e7177e074b4829f931875d.bin"
+    },
+    {
+      "path": "src/compat/08-ui-audio.js",
+      "size": 2618,
+      "sha256": "5e70e0ff2ce3de377b077baafb0cbe3e20c3ed2386fcce25e26aa5bbb514f016",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/5e70e0ff2ce3de377b077baafb0cbe3e20c3ed2386fcce25e26aa5bbb514f016.bin"
+    },
+    {
+      "path": "src/compat/09-nature-audio.js",
+      "size": 2310466,
+      "sha256": "d8424c5c12b2f25bd103e4365c45672b0110a575cc3fb9ffcc854bb478a135d5",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/d8424c5c12b2f25bd103e4365c45672b0110a575cc3fb9ffcc854bb478a135d5.bin"
+    },
+    {
+      "path": "src/compat/10-command-panel.js",
+      "size": 849,
+      "sha256": "e27244096f1cc4e19b2e1ce866d6f22dfd38cf11f95f8274253c0dcd2230e341",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/e27244096f1cc4e19b2e1ce866d6f22dfd38cf11f95f8274253c0dcd2230e341.bin"
+    },
+    {
+      "path": "src/render/actor-mesh.js",
+      "size": 2762,
+      "sha256": "a52752f08b5468f3f4dfda859a087d9c2d605486292bf25867fd1f755e223cef",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/a52752f08b5468f3f4dfda859a087d9c2d605486292bf25867fd1f755e223cef.bin"
+    },
+    {
+      "path": "src/render/actor-overlay.js",
+      "size": 1677,
+      "sha256": "05f1acb3ee80003f9f0979ab1c95930e3d39a58b1eda11b0c1675029968718bd",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/05f1acb3ee80003f9f0979ab1c95930e3d39a58b1eda11b0c1675029968718bd.bin"
+    },
+    {
+      "path": "src/render/camera.js",
+      "size": 888,
+      "sha256": "55f96cbbc1f26b7760dd91661f168381413e154a989adaf5cfce2c4dbac83685",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/55f96cbbc1f26b7760dd91661f168381413e154a989adaf5cfce2c4dbac83685.bin"
+    },
+    {
+      "path": "src/render/engine-controls.js",
+      "size": 2428,
+      "sha256": "dab4c7df8380d815bdea3c1c7ebfcfbc3f840a2facc13d3cf478a9caec353a4e",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/dab4c7df8380d815bdea3c1c7ebfcfbc3f840a2facc13d3cf478a9caec353a4e.bin"
+    },
+    {
+      "path": "src/render/hex-grid.js",
+      "size": 678,
+      "sha256": "6d5ea8d94dc212aeb4e9691128f0bae966cf377ea6077b6d52eba89b8bfd51de",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/6d5ea8d94dc212aeb4e9691128f0bae966cf377ea6077b6d52eba89b8bfd51de.bin"
+    },
+    {
+      "path": "src/render/live-map.js",
+      "size": 6016,
+      "sha256": "06b8ca16651678bf72e9fd8f4e4200ae7a7157d1b31c5b4a9994ec5b83fcc313",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/06b8ca16651678bf72e9fd8f4e4200ae7a7157d1b31c5b4a9994ec5b83fcc313.bin"
+    },
+    {
+      "path": "src/render/performance.js",
+      "size": 740,
+      "sha256": "a5be82c29df782fc3a12d2913b696050101305957834270cb2f01301f5904373",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/a5be82c29df782fc3a12d2913b696050101305957834270cb2f01301f5904373.bin"
+    },
+    {
+      "path": "src/render/pipeline.js",
+      "size": 240,
+      "sha256": "ec56a3accfe3b26c970391ba7164bc26b281037ede2b36432f92bbf5ac30dd31",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/ec56a3accfe3b26c970391ba7164bc26b281037ede2b36432f92bbf5ac30dd31.bin"
+    },
+    {
+      "path": "src/render/terrain-mesh.js",
+      "size": 1331,
+      "sha256": "d59f6a0521d2915a2517c7dda34f9adcc9c35ef4b211fa5b7e79ec240e5c161a",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/d59f6a0521d2915a2517c7dda34f9adcc9c35ef4b211fa5b7e79ec240e5c161a.bin"
+    },
+    {
+      "path": "src/render/textured-webgl.js",
+      "size": 5445,
+      "sha256": "37ceec3920659fcdf6ba7eb23530f5875e74e71a678346b33d811a17b42e8d1d",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/37ceec3920659fcdf6ba7eb23530f5875e74e71a678346b33d811a17b42e8d1d.bin"
+    },
+    {
+      "path": "src/render/visibility.js",
+      "size": 1261,
+      "sha256": "e245c301fab1dbd230c9fc98853f245f3134a78c04482dbb2ded16d34e54cecf",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/e245c301fab1dbd230c9fc98853f245f3134a78c04482dbb2ded16d34e54cecf.bin"
+    },
+    {
+      "path": "src/render/webgl.js",
+      "size": 1855,
+      "sha256": "462e348c02dc635f06844d84d1352d14ff2a87fb73b703274069a583ece85dd6",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/462e348c02dc635f06844d84d1352d14ff2a87fb73b703274069a583ece85dd6.bin"
+    },
+    {
+      "path": "src/render/world-mesh.js",
+      "size": 1752,
+      "sha256": "ea22ce90bf12f86d94f3a71ecadfc921e26dc9ffdae9e5d0452ef6db79315326",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/ea22ce90bf12f86d94f3a71ecadfc921e26dc9ffdae9e5d0452ef6db79315326.bin"
+    },
+    {
+      "path": "src/shared/bridge.js",
+      "size": 417,
+      "sha256": "b93fe4eea68fe048d8376618ff0c817130322b918b9d8c5b6501eec1ade204e7",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/b93fe4eea68fe048d8376618ff0c817130322b918b9d8c5b6501eec1ade204e7.bin"
+    },
+    {
+      "path": "src/shared/diagnostics.js",
+      "size": 827,
+      "sha256": "76efa581f8c4cfe195d90d96fedfea5dd573871dc7968afc9ecfd9489eaa4f02",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/76efa581f8c4cfe195d90d96fedfea5dd573871dc7968afc9ecfd9489eaa4f02.bin"
+    },
+    {
+      "path": "src/shared/gameplay.js",
+      "size": 4164,
+      "sha256": "fe674cb8f09490877046d6f569588226b1dedcd60eb5504e8910e2de9698ae0f",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/fe674cb8f09490877046d6f569588226b1dedcd60eb5504e8910e2de9698ae0f.bin"
+    },
+    {
+      "path": "src/simulation/economy-combat.js",
+      "size": 2500,
+      "sha256": "d458fcb4e2f9a4824cd1a0fe8eebcf0b14c84ca046d03b5563cb8d179c6f78fc",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/d458fcb4e2f9a4824cd1a0fe8eebcf0b14c84ca046d03b5563cb8d179c6f78fc.bin"
+    },
+    {
+      "path": "src/simulation/live-navigation.js",
+      "size": 1292,
+      "sha256": "610ec0cdf7e84129cda5d272e5d7e1076f79cb02467f8807b70b39ef11a90468",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/610ec0cdf7e84129cda5d272e5d7e1076f79cb02467f8807b70b39ef11a90468.bin"
+    },
+    {
+      "path": "src/simulation/movement.js",
+      "size": 4095,
+      "sha256": "9515de21ee46d375467d0686f6fab3debc461a3a9ec1795c0f5b6ce4ee038fe9",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/9515de21ee46d375467d0686f6fab3debc461a3a9ec1795c0f5b6ce4ee038fe9.bin"
+    },
+    {
+      "path": "src/simulation/navigation.js",
+      "size": 1360,
+      "sha256": "b7d86065c8aa22cb1abea177b6b742e09adc972fe5fcafe2f088bfe6808aba96",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/b7d86065c8aa22cb1abea177b6b742e09adc972fe5fcafe2f088bfe6808aba96.bin"
+    },
+    {
+      "path": "src/simulation/pipeline.js",
+      "size": 215,
+      "sha256": "89502e2acdb39b161360ef44cf9237214c5f5c5faa122f58342a2fc6d3666291",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/89502e2acdb39b161360ef44cf9237214c5f5c5faa122f58342a2fc6d3666291.bin"
+    },
+    {
+      "path": "src/simulation/route-cache.js",
+      "size": 794,
+      "sha256": "000458da4bdfd475c709f508b41c5d476180e39e94de5fa2464c374950abfe29",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/000458da4bdfd475c709f508b41c5d476180e39e94de5fa2464c374950abfe29.bin"
+    },
+    {
+      "path": "src/simulation/tribes.js",
+      "size": 382,
+      "sha256": "6c10938b3782418ce3dab8c7e1298bb0d553a0844a8bbf5d6e1d782511714fcd",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/6c10938b3782418ce3dab8c7e1298bb0d553a0844a8bbf5d6e1d782511714fcd.bin"
+    },
+    {
+      "path": "src/simulation/wasm/navigation.cpp",
+      "size": 2346,
+      "sha256": "39bd95d46402a55e951ded96a8f024029e5a73971e45f9c0279f185d4e439415",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/39bd95d46402a55e951ded96a8f024029e5a73971e45f9c0279f185d4e439415.bin"
+    },
+    {
+      "path": "src/simulation/wasm/navigation.wasm",
+      "size": 3367,
+      "sha256": "b210a6b025be22f48506ec4b6fe316d1be6c84751629347190bc08e1906bccec",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/b210a6b025be22f48506ec4b6fe316d1be6c84751629347190bc08e1906bccec.bin"
+    },
+    {
+      "path": "src/ui/styles/01.css",
+      "size": 289,
+      "sha256": "2a901fd2bb6bc9b326570f82f35a8a7c26789f85a879c62f9f98482bcfba12a2",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/2a901fd2bb6bc9b326570f82f35a8a7c26789f85a879c62f9f98482bcfba12a2.bin"
+    },
+    {
+      "path": "src/ui/styles/02.css",
+      "size": 2674527,
+      "sha256": "232d0daefbb6cbc71acbe4da27202bf98661df61bb1ca8f6334369fac2aac1ca",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/232d0daefbb6cbc71acbe4da27202bf98661df61bb1ca8f6334369fac2aac1ca.bin"
+    },
+    {
+      "path": "src/ui/styles/03.css",
+      "size": 375,
+      "sha256": "b5c7a4df443a75964e6494955886acdd169118ec979dc393c853e9c75d80adf2",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/b5c7a4df443a75964e6494955886acdd169118ec979dc393c853e9c75d80adf2.bin"
+    },
+    {
+      "path": "src/ui/styles/04.css",
+      "size": 500,
+      "sha256": "96ebadaaab4164d1dbfabafd1d02fac0e9595bb6c5e02f45b54ca408bbc625a7",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/96ebadaaab4164d1dbfabafd1d02fac0e9595bb6c5e02f45b54ca408bbc625a7.bin"
+    },
+    {
+      "path": "src/ui/styles/05.css",
+      "size": 20962,
+      "sha256": "6ef3893b5f00bdd0399c5a2cf81c5213c0eb7c916bcc6c873977b6e57a9ecc83",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/6ef3893b5f00bdd0399c5a2cf81c5213c0eb7c916bcc6c873977b6e57a9ecc83.bin"
+    },
+    {
+      "path": "src/ui/styles/06.css",
+      "size": 972,
+      "sha256": "cba7dd4cb66f2395811e1f006396bca7d059cf6442f75a65a75ac54b6e26dcdb",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/cba7dd4cb66f2395811e1f006396bca7d059cf6442f75a65a75ac54b6e26dcdb.bin"
+    },
+    {
+      "path": "src/ui/styles/07.css",
+      "size": 6115,
+      "sha256": "5124aec565b0870de491eff2892457a4c332b18b0beca04a44fbf107297310e0",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/5124aec565b0870de491eff2892457a4c332b18b0beca04a44fbf107297310e0.bin"
+    },
+    {
+      "path": "src/ui/styles/08.css",
+      "size": 3080,
+      "sha256": "892d2e0aa2ec12f4d83319b3e447b07b54492951aacb618cc337f2f278fab343",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/892d2e0aa2ec12f4d83319b3e447b07b54492951aacb618cc337f2f278fab343.bin"
+    },
+    {
+      "path": "src/ui/styles/09.css",
+      "size": 11458,
+      "sha256": "397e3b9020762566c5bdf0f725df0fa3e9fcfc11ec42ca4e2c5c29b6e499ede3",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/397e3b9020762566c5bdf0f725df0fa3e9fcfc11ec42ca4e2c5c29b6e499ede3.bin"
+    },
+    {
+      "path": "src/ui/styles/10.css",
+      "size": 1648,
+      "sha256": "eb18d108c4d294b5e6ace19cc15466d390cbd3199e2a55f736237f9a755a8c95",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/eb18d108c4d294b5e6ace19cc15466d390cbd3199e2a55f736237f9a755a8c95.bin"
+    },
+    {
+      "path": "src/ui/styles/11.css",
+      "size": 427,
+      "sha256": "ee598a325b39faf94b6d5443b32d46409ff522348083401890a6fc02fe7587f3",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/ee598a325b39faf94b6d5443b32d46409ff522348083401890a6fc02fe7587f3.bin"
+    },
+    {
+      "path": "src/ui/styles/12.css",
+      "size": 1909,
+      "sha256": "64939f9e099237a69f8904fdef145deca859b95b90ce83d9d9b312ad54262b0b",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/64939f9e099237a69f8904fdef145deca859b95b90ce83d9d9b312ad54262b0b.bin"
+    },
+    {
+      "path": "src/ui/styles/13.css",
+      "size": 43,
+      "sha256": "0f52a4df033f5d20f0af46681704277a77f4c445cd06196b35384362ae0458f4",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/0f52a4df033f5d20f0af46681704277a77f4c445cd06196b35384362ae0458f4.bin"
+    },
+    {
+      "path": "src/ui/styles/14.css",
+      "size": 622,
+      "sha256": "27dc41ce6c87a8cb7078e1f57e418e4751f42a4524de4daa504b9edc0841d4fc",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/27dc41ce6c87a8cb7078e1f57e418e4751f42a4524de4daa504b9edc0841d4fc.bin"
+    },
+    {
+      "path": "src/ui/styles/15.css",
+      "size": 959,
+      "sha256": "49136d22589e947063bc9717e9f3af4bad89d6f86a7df6ea465452d1728f1f12",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/49136d22589e947063bc9717e9f3af4bad89d6f86a7df6ea465452d1728f1f12.bin"
+    },
+    {
+      "path": "src/ui/styles/16.css",
+      "size": 74,
+      "sha256": "199a92ac3faf00ee9005c12a5dad7ffd618bde6042fc7820124829b75f6eb71f",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/199a92ac3faf00ee9005c12a5dad7ffd618bde6042fc7820124829b75f6eb71f.bin"
+    },
+    {
+      "path": "src/ui/styles/17.css",
+      "size": 26,
+      "sha256": "43dbc51f846a6257a99910f8865e265791539a4370d6a0496f681b84990c6070",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/43dbc51f846a6257a99910f8865e265791539a4370d6a0496f681b84990c6070.bin"
+    },
+    {
+      "path": "src/ui/styles/18.css",
+      "size": 307,
+      "sha256": "e28209ecb3c2704bd500e5640aede87f15711b6b2f29faa7b99841614294bfdf",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/e28209ecb3c2704bd500e5640aede87f15711b6b2f29faa7b99841614294bfdf.bin"
+    },
+    {
+      "path": "src/workers/client.js",
+      "size": 906,
+      "sha256": "1be55cb4a5cf5d52ca8c54f78a1f4c5b225db2ab1e3e3e439caa2f66377ba049",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/1be55cb4a5cf5d52ca8c54f78a1f4c5b225db2ab1e3e3e439caa2f66377ba049.bin"
+    },
+    {
+      "path": "src/workers/navigation-worker.js",
+      "size": 857,
+      "sha256": "61ca689db5346fc725d49dc108328b3a9ddc924eb2898b21a0fe6b836521dcd9",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.2/61ca689db5346fc725d49dc108328b3a9ddc924eb2898b21a0fe6b836521dcd9.bin"
+    }
+  ]
+}
