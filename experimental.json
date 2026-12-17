@@ -1,7 +1,7 @@
 {
-  "version": "54.0.30",
-  "sha256": "d920ad89b3bbb5f7c84b21ae63473bdf4ffa62f704b66a1e77ff6495557edbba",
-  "size": 102088040,
-  "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/v54.0.30/Noctharyn_v54_0_30.html",
-  "notes": "Poľnohospodárstvo, konkrétne potraviny, magické jadrá a logistika AI, automatické útoky na diaľku, opravy daní a diplomacie. Experimentálna verzia."
+  "version": "54.0.31",
+  "sha256": "71ccef41b0912fcecc478c286184d83d30c43b7a520cec5dfd427da2839e8db0",
+  "size": 102088754,
+  "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/v54.0.31/Noctharyn_v54_0_31.html",
+  "notes": "Oprava daňového okna, výber plodín priamo na farme a produkcia 5 many denne v akadémii. Experimentálna verzia."
 }
