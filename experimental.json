@@ -1,7 +1,7 @@
 {
-  "version": "54.0.29",
-  "sha256": "77b44d2a5298e19cba9075322b6abb3b45fb83289691d82fc5639bf5089dee4c",
-  "size": 102078592,
-  "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/v54.0.29/Noctharyn_v54_0_29.html",
-  "notes": "Logistika a hospodárstvo – oprava daní, trojdňová bilancia zásob, kapacita nosičov 40 a päť logistických výskumov po +5. Experimentálna verzia."
+  "version": "54.0.30",
+  "sha256": "d920ad89b3bbb5f7c84b21ae63473bdf4ffa62f704b66a1e77ff6495557edbba",
+  "size": 102088040,
+  "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/v54.0.30/Noctharyn_v54_0_30.html",
+  "notes": "Poľnohospodárstvo, konkrétne potraviny, magické jadrá a logistika AI, automatické útoky na diaľku, opravy daní a diplomacie. Experimentálna verzia."
 }
