@@ -1,0 +1,60 @@
+{
+  "version": "2.0.3",
+  "files": [
+    {
+      "path": "main.cjs",
+      "size": 3911,
+      "sha256": "e6e6bc4c355b24db132e95dd87940813e617f581f0d1039e14be2ed19559327f"
+    },
+    {
+      "path": "preload.cjs",
+      "size": 326,
+      "sha256": "d65e20d1a353a1087f0d7fd38a9b6b024cb222cb5335b87258352dec8c9d44d2"
+    },
+    {
+      "path": "remote.cjs",
+      "size": 2852,
+      "sha256": "308568dd19cd10bd7cd736c5a660467b83bc4af28868fe322c8dd090fb52e58b"
+    },
+    {
+      "path": "update.cjs",
+      "size": 1597,
+      "sha256": "d02c30367bf440d2c0b108d8299a839c38b667643a910dac12100ad9c1fca54a"
+    },
+    {
+      "path": "running.cjs",
+      "size": 485,
+      "sha256": "d05c5e644ca6d107f0994d79c43ed18ba374e4e38a44d871396ca78d0f045a51"
+    },
+    {
+      "path": "ui.js",
+      "size": 1361,
+      "sha256": "b8198e16835c9a52b3bc98102d9de03de3350f00f7da6d3bcb0512f20cafc6ff"
+    },
+    {
+      "path": "index.html",
+      "size": 1474,
+      "sha256": "511bcfb2f88c3611298f10b7ce97d7c723b004fb91a79c2bf09c757016c40aea"
+    },
+    {
+      "path": "package.json",
+      "size": 72,
+      "sha256": "cc6c1b3f9de91b5038174761f6d2b468e340d05fea692638bfcd182b75b59bbd"
+    },
+    {
+      "path": "hero.webp",
+      "size": 1977786,
+      "sha256": "14d4c04a91b34631d5d4389b0638344ae3c5c01d95d08ba6b8bb6d1d8d9c152e"
+    },
+    {
+      "path": "icon.ico",
+      "size": 17350,
+      "sha256": "0d160ba52d4d964d88a932e5691cb7b878cf45ff408a8b9a23513a96c7ec6f59"
+    },
+    {
+      "path": "self-update.cjs",
+      "size": 2418,
+      "sha256": "d4190ef82c4bd42ed5c0cb0efcf41edd8c46a06b505233230477b500d4b273c0"
+    }
+  ]
+}
