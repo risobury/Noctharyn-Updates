@@ -1,7 +1,7 @@
 {
-  "version": "54.0.33",
-  "sha256": "02e2a9cdf8e60172cf96bc98ea4b9b7aac5292b50b372591760a6045a80c36e5",
-  "size": 102091996,
-  "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/v54.0.33/Noctharyn_v54_0_33.html",
-  "notes": "FPS Hotfix: optimalizácia vykresľovania stromov a hôr pri zoome pod 65 %, vyhladzovania a vyrovnávacej pamäte. Experimentálna verzia."
+  "version": "54.0.34",
+  "sha256": "a37c230f97ff5b6126c0cc80035f5d9b7d58989f5cb085d70c4c221dba840b88",
+  "size": 102094455,
+  "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/v54.0.34/Noctharyn_v54_0_34.html",
+  "notes": "Optimalizácia výkonu pri oddialení, menovky vládcov, oprava výroby magických jadier a panela magilodenice. Experimentálna verzia."
 }
