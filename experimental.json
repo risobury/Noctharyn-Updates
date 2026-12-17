@@ -1,7 +1,7 @@
 {
-  "version": "54.0.27",
-  "sha256": "3f2d95e6f9cc09d716374398cfbc0a38885a9d821f64dd1ec0eb64ba8b8dd0cf",
-  "size": 102062348,
-  "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/v54.0.27/Noctharyn_v54_0_27.html",
-  "notes": "Náčelníci divočiny – väčšie modely hrdinov, náčelníci táborísk, výraznejšie horské ložiská a čistejšia výstavba. Experimentálna verzia."
+  "version": "54.0.28",
+  "sha256": "5878e840dfe518025000d801f37237a28e876591c0875f0e719852e15a157fd5",
+  "size": 102074732,
+  "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/v54.0.28/Noctharyn_v54_0_28.html",
+  "notes": "Živá ekonomika – inventáre úložísk a výrobných budov, fyzická preprava a zásobovanie, strata zásob a spadnutý náklad. Experimentálna verzia."
 }
