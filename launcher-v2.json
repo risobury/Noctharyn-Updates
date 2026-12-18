@@ -1,5 +1,5 @@
 {
-  "version": "2.0.3",
+  "version": "2.0.4",
   "files": [
     {
       "path": "main.cjs",
@@ -13,8 +13,8 @@
     },
     {
       "path": "remote.cjs",
-      "size": 2852,
-      "sha256": "308568dd19cd10bd7cd736c5a660467b83bc4af28868fe322c8dd090fb52e58b"
+      "size": 2863,
+      "sha256": "afe336f3f3237984d6eb095e25cee0150f09c080446369719495d32e74bea94e"
     },
     {
       "path": "update.cjs",
@@ -34,12 +34,12 @@
     {
       "path": "index.html",
       "size": 1474,
-      "sha256": "511bcfb2f88c3611298f10b7ce97d7c723b004fb91a79c2bf09c757016c40aea"
+      "sha256": "c87cc75ad606c19cfa1af7bc88d4f21c97dec55c364f9febf33606349cc0ff8d"
     },
     {
       "path": "package.json",
       "size": 72,
-      "sha256": "cc6c1b3f9de91b5038174761f6d2b468e340d05fea692638bfcd182b75b59bbd"
+      "sha256": "15397d1374b72b332c72535e571930be68eeac6096036b89ba6399f3ada19b3c"
     },
     {
       "path": "hero.webp",
