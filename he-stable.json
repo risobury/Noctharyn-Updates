@@ -1,6 +1,6 @@
 {
   "channel": "stable",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "files": [
     {
       "path": "assets/audio/061_asset_061.mp3",
@@ -514,15 +514,15 @@
     },
     {
       "path": "index.html",
-      "size": 16274,
-      "sha256": "82b5a0c55e65eb0000172c4034263bedd6020bedb817118022f403c39d4dade9",
-      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.4/82b5a0c55e65eb0000172c4034263bedd6020bedb817118022f403c39d4dade9.bin"
+      "size": 16408,
+      "sha256": "34172b0ef3696f8b6e0723e89151aea77e3af439225984a9381bd5b7c57ff2a6",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.5/34172b0ef3696f8b6e0723e89151aea77e3af439225984a9381bd5b7c57ff2a6.bin"
     },
     {
       "path": "package.json",
-      "size": 1313,
-      "sha256": "f23fb3e574f870ebe61709e9828999cf71fcd082eaf18f34fe7ba3240ecceada",
-      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.4/f23fb3e574f870ebe61709e9828999cf71fcd082eaf18f34fe7ba3240ecceada.bin"
+      "size": 1312,
+      "sha256": "0351207cf3e33ebd3cd6f84d619d41bf0f95ee557337fd4e00f4048cb80fea02",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.5/0351207cf3e33ebd3cd6f84d619d41bf0f95ee557337fd4e00f4048cb80fea02.bin"
     },
     {
       "path": "prototypes/actors.html",
@@ -535,6 +535,12 @@
       "size": 1160,
       "sha256": "18d97d5a87993548f98d59b37e1546c70682e4e554a492e8797beef041fad1e3",
       "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.4/18d97d5a87993548f98d59b37e1546c70682e4e554a492e8797beef041fad1e3.bin"
+    },
+    {
+      "path": "prototypes/noctharyn-td.html",
+      "size": 33558,
+      "sha256": "4678c770d66d2bae21a73a73f0ba32e905cd57fcf8c8847ad024e00d097006d2",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.5/4678c770d66d2bae21a73a73f0ba32e905cd57fcf8c8847ad024e00d097006d2.bin"
     },
     {
       "path": "prototypes/optimized.html",
