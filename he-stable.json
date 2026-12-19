@@ -1,6 +1,6 @@
 {
   "channel": "stable",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "files": [
     {
       "path": "assets/audio/061_asset_061.mp3",
@@ -515,8 +515,8 @@
     {
       "path": "index.html",
       "size": 16408,
-      "sha256": "34172b0ef3696f8b6e0723e89151aea77e3af439225984a9381bd5b7c57ff2a6",
-      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.5/34172b0ef3696f8b6e0723e89151aea77e3af439225984a9381bd5b7c57ff2a6.bin"
+      "sha256": "4ceec53ca4c7fb168fb404e969fcc2efb4de110e15f48c6d87188bb7ff049424",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.6/4ceec53ca4c7fb168fb404e969fcc2efb4de110e15f48c6d87188bb7ff049424.bin"
     },
     {
       "path": "package.json",
@@ -574,9 +574,9 @@
     },
     {
       "path": "src/compat/02-game-core.js",
-      "size": 84073104,
-      "sha256": "282fe74e6534a04e058b9c4c03f282e4b1acc3f68bf8d8c9425679009ea8fa21",
-      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.4/282fe74e6534a04e058b9c4c03f282e4b1acc3f68bf8d8c9425679009ea8fa21.bin"
+      "size": 84073573,
+      "sha256": "6feea0ed2e5c79e203053c57cea6858c9c1126daab132cd4ce04822d3e81c93c",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.6/6feea0ed2e5c79e203053c57cea6858c9c1126daab132cd4ce04822d3e81c93c.bin"
     },
     {
       "path": "src/compat/03-fullscreen.js",
