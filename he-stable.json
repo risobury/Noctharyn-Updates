@@ -1,6 +1,6 @@
 {
   "channel": "stable",
-  "version": "0.0.8.1",
+  "version": "0.0.9",
   "files": [
     {
       "path": "assets/audio/061_asset_061.mp3",
@@ -514,9 +514,9 @@
     },
     {
       "path": "index.html",
-      "size": 17817,
-      "sha256": "85f1b59c0abe2981e802c5e54761427c4edf5a85712508303dfa0242a3115e59",
-      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.8-full/85f1b59c0abe2981e802c5e54761427c4edf5a85712508303dfa0242a3115e59.bin"
+      "size": 18906,
+      "sha256": "92820473c50315e66b14867ad1316748299421ac9849c48bb3fb13eef32b9c46",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.9/92820473c50315e66b14867ad1316748299421ac9849c48bb3fb13eef32b9c46.bin"
     },
     {
       "path": "package.json",
@@ -574,9 +574,9 @@
     },
     {
       "path": "src/compat/02-game-core.js",
-      "size": 84093845,
-      "sha256": "6744cf84cfdb18c6a44df81586d016f884d6b5bb5bff482da07fb37deea603b4",
-      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.8.1/6744cf84cfdb18c6a44df81586d016f884d6b5bb5bff482da07fb37deea603b4.bin"
+      "size": 84094371,
+      "sha256": "e2a83c25442a8abe07d90ea5feacecc8ba4b84884ac3abbce3b0ab66da7bb399",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.9/e2a83c25442a8abe07d90ea5feacecc8ba4b84884ac3abbce3b0ab66da7bb399.bin"
     },
     {
       "path": "src/compat/03-fullscreen.js",
@@ -647,8 +647,8 @@
     {
       "path": "src/render/engine-controls.js",
       "size": 2428,
-      "sha256": "d5a1c10555982079e72a8f2ccdc6924de5ffe59bfc4d53f76532795617a60448",
-      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.8-full/d5a1c10555982079e72a8f2ccdc6924de5ffe59bfc4d53f76532795617a60448.bin"
+      "sha256": "736e4548fef2befddef4495dcccea047034db01e184bb8658b3d0be8704bfca2",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.9/736e4548fef2befddef4495dcccea047034db01e184bb8658b3d0be8704bfca2.bin"
     },
     {
       "path": "src/render/hex-grid.js",
