@@ -1,6 +1,6 @@
 {
   "channel": "stable",
-  "version": "0.0.11",
+  "version": "0.0.12",
   "files": [
     {
       "path": "assets/audio/061_asset_061.mp3",
@@ -515,8 +515,8 @@
     {
       "path": "index.html",
       "size": 20685,
-      "sha256": "17044547ebcf91b207505238d1bd0f9411808aefe3c4854f9b4d16b426e25867",
-      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.11/17044547ebcf91b207505238d1bd0f9411808aefe3c4854f9b4d16b426e25867.bin"
+      "sha256": "b060154ae8028863b9fd85f60865e3e4b716d1e85ee71058645cd4abf6989077",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.12/b060154ae8028863b9fd85f60865e3e4b716d1e85ee71058645cd4abf6989077.bin"
     },
     {
       "path": "package.json",
@@ -574,9 +574,9 @@
     },
     {
       "path": "src/compat/02-game-core.js",
-      "size": 84095960,
-      "sha256": "aad41776781ca87ba1638e66358cca081701f895081c4915d7b7f44469948f8d",
-      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.11/aad41776781ca87ba1638e66358cca081701f895081c4915d7b7f44469948f8d.bin"
+      "size": 84101403,
+      "sha256": "c991eab1015a2bce4c0d10b465458e26e922225043c633b1de7fd9ebe7bb0d40",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.12/c991eab1015a2bce4c0d10b465458e26e922225043c633b1de7fd9ebe7bb0d40.bin"
     },
     {
       "path": "src/compat/03-fullscreen.js",
@@ -647,8 +647,8 @@
     {
       "path": "src/render/engine-controls.js",
       "size": 2674,
-      "sha256": "e5df8873fd4859e4b75753e262848c7f608584e980fb857365cdc36bec1cf99f",
-      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.11/e5df8873fd4859e4b75753e262848c7f608584e980fb857365cdc36bec1cf99f.bin"
+      "sha256": "b93a1742a7fb3fc23374c40a7b818647e7f9cfc02876a946eb4ff4480d803bf7",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.12/b93a1742a7fb3fc23374c40a7b818647e7f9cfc02876a946eb4ff4480d803bf7.bin"
     },
     {
       "path": "src/render/hex-grid.js",
