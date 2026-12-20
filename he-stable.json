@@ -1,6 +1,6 @@
 {
   "channel": "stable",
-  "version": "0.0.8",
+  "version": "0.0.8.1",
   "files": [
     {
       "path": "assets/audio/061_asset_061.mp3",
@@ -574,9 +574,9 @@
     },
     {
       "path": "src/compat/02-game-core.js",
-      "size": 84093842,
-      "sha256": "60df7405775f0fa92bfe4b33e396d29716bc08db248efeb808092e82bc7350e6",
-      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.8-full/60df7405775f0fa92bfe4b33e396d29716bc08db248efeb808092e82bc7350e6.bin"
+      "size": 84093845,
+      "sha256": "6744cf84cfdb18c6a44df81586d016f884d6b5bb5bff482da07fb37deea603b4",
+      "url": "https://github.com/risobury/Noctharyn-Updates/releases/download/he-0.0.8.1/6744cf84cfdb18c6a44df81586d016f884d6b5bb5bff482da07fb37deea603b4.bin"
     },
     {
       "path": "src/compat/03-fullscreen.js",
